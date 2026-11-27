@@ -38,6 +38,12 @@
           "description": "شناخت مربع، مستطیل، لوزی و متوازی‌الاضلاع",
           "url": "lessons/chapter-03/quadrilaterals.html",
           "image": "lesson-art/chapter-03/quadrilaterals.webp"
+        },
+        {
+          "title": "زاویه‌های داخلی؛ سرزمین اسرار چندضلعی‌ها",
+          "description": "هفت ایستگاه تعاملی مطابق صفحات ۴۲ تا ۴۵: کاشی‌کاری، مجموع زاویه‌های داخلی، چندضلعی‌های منتظم، معماهای کتاب و چالش قهرمانی",
+          "url": "lessons/chapter-03/interior-angles.html",
+          "image": "lesson-art/chapter-03/interior-angles.webp"
         }
       ]
     },
